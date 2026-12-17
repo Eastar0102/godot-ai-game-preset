@@ -1,0 +1,7 @@
+{
+  "_comment": "Background music. tracks: name -> file under assets/processed/ (wav/ogg, loops automatically) + volume_db. AI tracks: tools/gen_bgm_ai.py + tools/bgm_prompts.json.",
+  "fade_seconds": 1.2,
+  "duck_db": -12,
+  "pause_duck_db": -8,
+  "tracks": {}
+}

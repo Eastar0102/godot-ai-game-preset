@@ -1,0 +1,51 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Game Preset"
+config/version="0.1.0"
+run/main_scene="res://src/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+DataStore="*res://src/data_store.gd"
+Loc="*res://src/loc.gd"
+Settings="*res://src/core/settings.gd"
+Sfx="*res://src/sfx.gd"
+Music="*res://src/core/music.gd"
+Menus="*res://src/ui/menus.gd"
+DebugOverlay="*res://src/debug_overlay.gd"
+DevTools="*res://src/dev_tools.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/studio/plugin.cfg")
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Pretendard-SemiBold.otf"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[studio]
+
+adapter="res://src/game/studio_adapter.gd"

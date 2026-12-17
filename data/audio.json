@@ -1,0 +1,7 @@
+{
+  "_comment": "event -> sound files under assets/processed/ (one picked at random), volume in dB, bus (SFX default, Music for jingles), duck: true lowers the BGM while it plays.",
+  "text":      { "files": ["sfx/text.ogg"], "volume_db": -12 },
+  "ui_focus":  { "files": ["sfx/ui_focus.ogg"], "volume_db": -14 },
+  "ui_select": { "files": ["sfx/ui_select.ogg"], "volume_db": -8 },
+  "ui_back":   { "files": ["sfx/ui_back.ogg"], "volume_db": -10 }
+}

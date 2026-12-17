@@ -1,0 +1,60 @@
+{
+  "sections": [
+    {
+      "title": {
+        "ko": "만든 사람",
+        "en": "Made by"
+      },
+      "lines": [
+        {
+          "ko": "기획·제작: (이름을 넣어 주세요)",
+          "en": "Design & development: (your name here)"
+        },
+        {
+          "ko": "Claude Code와 함께 만들었어요",
+          "en": "Built with Claude Code"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "아트·사운드",
+        "en": "Art & Sound"
+      },
+      "lines": [
+        {
+          "ko": "(사용한 에셋과 출처를 적어 주세요)",
+          "en": "(list the assets you used and their sources)"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "폰트",
+        "en": "Font"
+      },
+      "lines": [
+        {
+          "ko": "Pretendard — Kil Hyung-jin, SIL OFL 1.1",
+          "en": "Pretendard — Kil Hyung-jin, SIL OFL 1.1"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "엔진",
+        "en": "Engine"
+      },
+      "lines": [
+        {
+          "ko": "Godot Engine (godotengine.org) — MIT 라이선스",
+          "en": "Godot Engine (godotengine.org) — MIT License"
+        },
+        {
+          "ko": "© Juan Linietsky, Ariel Manzur, Godot 기여자들",
+          "en": "© Juan Linietsky, Ariel Manzur and Godot contributors"
+        }
+      ]
+    }
+  ]
+}

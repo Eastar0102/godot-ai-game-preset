@@ -1,0 +1,10 @@
+.godot/
+shots/
+builds/
+*.tmp
+__pycache__/
+/assets/raw/
+/tools/bin/
+
+# games made with tools/new_game.py live here; each is its own project (and its own repo)
+/games/
